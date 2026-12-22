@@ -2,6 +2,13 @@ SmartSchool Report Management System
 
 A responsive school report demo made with HTML, CSS and JavaScript.
 
+Student Information
+
+Prepared By: Akinade, Olurotimi Akintayo
+Course: Cyber Security
+Student ID/Reg. No.: 301879286
+Matric No.: 2025/CYB/1126
+
 Features
 
 - Register students with unique IDs
