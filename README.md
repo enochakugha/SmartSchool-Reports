@@ -39,7 +39,3 @@ Application screenshots are available in the "screenshots" folder.
 "Student Reports" (screenshots/03-Student-Reports.png)
 
 "Report Card" (screenshots/04-Report-Card.png)
-
-Live Website
-
-After enabling GitHub Pages, add your published website URL here.
