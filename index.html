@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartSchool Reports</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div>
+            <h1>SmartSchool</h1>
+            <p>Student Report Management System</p>
+        </div>
+
+        <span>Academic Dashboard</span>
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Dashboard Statistics -->
+        <section class="stats">
+
+            <article>
+                <small>Students</small>
+                <strong id="studentCount">0</strong>
+            </article>
+
+            <article>
+                <small>Reports</small>
+                <strong id="reportCount">0</strong>
+            </article>
+
+            <article>
+                <small>Class average</small>
+                <strong id="classAverage">0%</strong>
+            </article>
+
+        </section>
+
+
+        <!-- Student Registration and Scores -->
+        <section class="grid">
+
+            <!-- Student Registration Form -->
+            <div class="panel">
+
+                <h2>Register Student</h2>
+
+                <form id="studentForm">
+
+                    <label>
+                        Student name
+
+                        <input
+                            id="studentName"
+                            required
+                            maxlength="80"
+                            placeholder="e.g. Ada Okafor"
+                        >
+                    </label>
+
+                    <label>
+                        Student ID
+
+                        <input
+                            id="studentId"
+                            required
+                            maxlength="30"
+                            placeholder="e.g. STU001"
+                        >
+                    </label>
+
+                    <label>
+                        Class
+
+                        <input
+                            id="studentClass"
+                            required
+                            maxlength="30"
+                            placeholder="e.g. JSS 2"
+                        >
+                    </label>
+
+                    <button>Add Student</button>
+
+                </form>
+
+            </div>
+
+
+            <!-- Subject Scores Form -->
+            <div class="panel">
+
+                <h2>Enter Subject Scores</h2>
+
+                <form id="scoreForm">
+
+                    <label>
+                        Student
+
+                        <select id="studentSelect" required>
+                        </select>
+                    </label>
+
+                    <label>
+                        Subject
+
+                        <select id="subject" required>
+
+                            <option>English</option>
+
+                            <option>Mathematics</option>
+
+                            <option>Science</option>
+
+                            <option>Social Studies</option>
+
+                            <option>Computer Studies</option>
+
+                        </select>
+                    </label>
+
+                    <label>
+                        Score (0 to 100)
+
+                        <input
+                            id="score"
+                            type="number"
+                            min="0"
+                            max="100"
+                            required
+                        >
+                    </label>
+
+                    <button>Save Score</button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- Student Reports Section -->
+        <section class="panel">
+
+            <div class="heading">
+
+                <h2>Student Reports</h2>
+
+                <!-- Search Student -->
+                <input
+                    id="search"
+                    placeholder="Search name, ID or class"
+                    aria-label="Search students"
+                >
+
+            </div>
+
+
+            <!-- Reports Table -->
+            <div class="tablewrap">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Student</th>
+                            <th>ID</th>
+                            <th>Class</th>
+                            <th>Subjects</th>
+                            <th>Average</th>
+                            <th>Grade</th>
+                            <th>Actions</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="rows">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- Grading System Information -->
+            <p class="hint">
+                Grades:
+                A = 70–100,
+                B = 60–69,
+                C = 50–59,
+                D = 45–49,
+                F = below 45.
+                Example data only.
+            </p>
+
+        </section>
+
+
+        <!-- System Messages -->
+        <p
+            id="message"
+            role="status"
+            aria-live="polite">
+        </p>
+
+    </main>
+
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
